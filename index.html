@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paolo Mentasti</title>
+    <link rel="icon" type="image/png" href="resources/amphora.png">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body data-cms-app>
+    <header class="mobile-header">
+      <div class="mobile-header-bar">
+        <a class="mobile-brand" data-mobile-brand href="#home">Paolo Mentasti</a>
+        <button type="button" class="mobile-menu-btn" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation">
+          <span>Menu</span>
+          <span class="mobile-menu-icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+      <nav id="mobile-nav" class="mobile-drawer" data-nav-drawer aria-label="Main navigation">
+        <ul class="nav-list" data-mobile-nav></ul>
+      </nav>
+      <nav class="mobile-section-bar" data-mobile-section-bar aria-label="Exhibition sections" hidden></nav>
+    </header>
+
+    <div class="site-shell">
+      <aside class="sidebar">
+        <nav aria-label="Main navigation">
+          <a class="site-title" data-desktop-brand href="#home">Paolo Mentasti</a>
+          <ul class="nav-list" data-desktop-nav></ul>
+        </nav>
+      </aside>
+
+      <main class="main-content" data-cms-main>
+        <div class="cms-loading" aria-live="polite">Loading&hellip;</div>
+      </main>
+    </div>
+
+    <script src="popcorn.js"></script>
+    <script src="config.js"></script>
+    <script src="site.js"></script>
+    <script src="cms.js"></script>
+  </body>
+</html>
